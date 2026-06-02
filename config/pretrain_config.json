@@ -1,0 +1,10 @@
+
+       {
+    "root": "your root",
+    "pretrain_num_clients": [3,3,3,3,3,3,3],
+    "finetune_num_clients": [3,3,3,3,3,3,3],
+    "tasks": ["node_cls", "node_cls", "node_cls", "link_pre", "link_pre", "graph_cls", "graph_cls"],
+    "datasets": ["pubmed", "wikics", "arxiv", "FB15K237", "WN18RR", "chemhiv", "chempcba"],
+    "weights":[ 1, 1, 1, 1, 1, 1, 1],
+    "finetune_datasets": ["pubmed", "wikics", "arxiv", "FB15K237", "WN18RR", "chemhiv","chempcba"]
+    }
